@@ -24,13 +24,13 @@ Returns:
 
 # Comet
 
-The comet anomaly is a wandering anomaly, it does stay put in one place like many other. It burns, set aflame, and kills anyone which it touches. True to its game counter part it goes in a fixed path loop.
+The comet anomaly is a wandering anomaly, it does stay put in one place like many other. It burns, sets aflame, and kills anyone which it touches. True to its game counterpart it goes in a fixed path loop.
 
 ## Setup
 
-This anomaly is an 3den editor based module only. Due to the advanced setup you cannot use it in Zeus alone, except if you use scripting.
+This anomaly is an 3den editor-based module only. Due to the advanced setup, you cannot use it in Zeus alone, except if you use scripting.
 
-It follows a set of markers which have a number appended at the end. Recommended are "Empty" markers for this. It will follow all 3 axis of the marker, that include height.
+It follows a set of markers which have a number appended at the end. Recommended are "Empty" markers for this. It will follow all 3 axes of the marker, that include height.
 
 As example, setting the "Marker" field in the module to `comet_path` means the comet will follow along markers starting with the name `comet_path0` and then to the next increasing number that is `comet_path1`.
 
@@ -46,7 +46,7 @@ That means with this set of markers:
 
 The comet will start at marker `comet_path0` then to `comet_path1`... until it reaches marker `comet_path6`. From there it will go to `comet_path0` to complete the loop and start a new round.
 
-This path gets smoothened using bezier curves. If you see the comet clip through walls or the terrain, you can either adapt the marker positions or uncheck the smoothing, then it will go straight from marker to marker.
+This path gets smoothened using Bezier curves. If you see the comet clip through walls or the terrain, you can either adapt the marker positions or uncheck the smoothing, then it will go straight from marker to marker.
 
 **The first marker MUST end with a 0!**
 
@@ -68,7 +68,7 @@ Returns:
 
 # Electra
 
-A field of static electricity buzzing around, shocking anyone who dares to enter.
+A field of static electricity buzzing around, shocking anyone who dares to enter. This one also likes to permanently flash fuse any vehicle’s engine!
 
 ## Setup
 
@@ -92,7 +92,7 @@ Returns:
 
 # Fog
 
-A large field filled with white fog. It seems harmless until you breath in the fog, then it corodes your lungs.
+A large field filled with white fog. It seems harmless until you breathe in the fog, then it corrodes your lungs. Make sure to wear a gas mask!
 
 ## Setup
 
@@ -118,7 +118,7 @@ Parameter:
 
 # Fruitpuch
 
-Weird green goo on a surface that seems to bubble and emit green light. Who ever steps into that gets a nasty chemical burn on their feet. One is seemingly harmless, but they come in number and are always blocking your path...
+Weird green goo on a surface that seems to bubble and emit green light. Whoever steps into that gets a nasty chemical burn on their feet. One is seemingly harmless, but they come in number and are always blocking your path...
 
 ## Setup
 
@@ -142,7 +142,7 @@ Returns:
 
 # Meatgrinder
 
-An anomaly that looks at first like some whirling leafs, same as a springboard, but once it is acivated it sucks anything in and then minces it into fine dust, or if it was something living, into minced meat.
+An anomaly that looks at first like some whirling leaves, same as a springboard, but once it is activated it sucks anything in and then minces it into fine dust, or if it was something living, into minced meat.
 
 ## Setup
 
@@ -166,7 +166,7 @@ Returns:
 
 # Psy Discharge
 
-A ball shaped anomaly suddenly appearing in the sky. The shape grows until it bursts and unleashes "psy energy" which damages anyone standing beneath the sphere.
+A ball shaped anomaly suddenly appeared in the sky. The shape grows until it bursts and unleashes "psy energy" which damages anyone standing beneath the sphere.
 
 ## Setup
 
@@ -174,7 +174,7 @@ The module in 3den will fire upon mission preview or start, you can prevent this
 
 Once the anomaly is activated its discharge time is **5 seconds**. During that time people can attempt to escape its range or seek shelter underneath an object to shield themself from the psy blast.
 
-This is a one time anomaly! After the activation is done, it will not activate once more! \
+This is a one-time anomaly! After the activation is done, it will not activate once more! \
 If you want a spot on the map that has regular discharges, I suggest scripting this.
 
 _This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
@@ -195,7 +195,7 @@ Returns:
 
 # Springboard
 
-Seen as whirling leafs, upon closer inspection you see small refraction of small things being repulsed from entereing. If anyone touches the anomaly, they are forcibly flung away from it.
+Seen as whirling leaves, upon closer inspection you see small refraction of small things being repulsed from entering. If anyone touches the anomaly, they are forcibly flung away from it.
 
 ## Setup
 
@@ -219,7 +219,7 @@ Returns:
 
 # Teleport
 
-A large disc of pulsing energy, it hums when close. Touching it will forcibly relocate you to its sister anomaly enabling faster travel or access to hidden spot. Or just death, who knows.
+A large disc of pulsing energy, it hums when close. Touching it will forcibly relocate you to its sister anomaly enabling faster travel or access to hidden spots. Or just death, who knows.
 
 ## Setup
 
@@ -227,7 +227,7 @@ The 3den module will spawn a teleport anomaly at the placed location.
 
 You **MUST** set a teleport ID in the module. Any other teleport anomaly with the same ID will act as its sister anomaly.
 
-You **cannot** have more than two teleport anomaly with the same ID, you need to chose another ID and pair it with another anomaly.
+You **cannot** have more than two teleport anomalies with the same ID, you need to choose another ID and pair it with another anomaly.
 
 _This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
 
