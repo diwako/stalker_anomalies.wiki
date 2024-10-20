@@ -187,7 +187,7 @@ This function **MUST** be run on **ALL** machines!
 Function: diwako_anomalies_main_fnc_createPsyDischarge
 
 Parameter:
-    _pos - PositionASLwhere the anomaly should be (default: [0,0,0]])
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
 
 Returns:
     Anomaly Trigger
