@@ -1,4 +1,4 @@
-The detector is an in the player's inventory. By default, this item is of class `AnomalyDetector`.
+The detector is an item in the player's inventory. By default, this item is of class `AnomalyDetector`.
 
 However, you can change the item designated as detector in the mod's CBA setting's Menu (also known as Addon Options), in case you have a more fitting item for the job.
 
