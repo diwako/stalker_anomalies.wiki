@@ -172,6 +172,11 @@ A ball shaped anomaly suddenly appearing in the sky. The shape grows until it bu
 
 The module in 3den will fire upon mission preview or start, you can prevent this by using trigger logic. I am sure there are tons of tutorials around to delay module activation until then.
 
+Once the anomaly is activated its discharge time is **5 seconds**. During that time people can attempt to escape its range or seek shelter underneath an object to shield themself from the psy blast.
+
+This is a one time anomaly! After the activation is done, it will not activate once more! \
+If you want a spot on the map that has regular discharges, I suggest scripting this.
+
 _This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
 
 ## Scripting
