@@ -223,8 +223,6 @@ A large disc of pulsing energy, it hums when close. Touching it will forcibly re
 
 ## Setup
 
-## Setup
-
 The 3den module will spawn a teleport anomaly at the placed location.
 
 You **MUST** set a teleport ID in the module. Any other teleport anomaly with the same ID will act as its sister anomaly.
