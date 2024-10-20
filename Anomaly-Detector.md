@@ -1,8 +1,10 @@
+# Anomaly Detector
+
 The detector is an in the player's inventory. By default, this item is of class `AnomalyDetector`.
 
-However, you can change the item designated as Detector in the mod's CBA setting's Menu (also known as Addon Options), in case you have a more fitting item for the job.
+However, you can change the item designated as detector in the mod's CBA setting's Menu (also known as Addon Options), in case you have a more fitting item for the job.
 
-The detector starts beeping whenever it detects an anomaly within range. It starts to beep faster the closer you get. It will always prioritize the closest anomaly for the beeping!
+The detector starts beeping whenever it is enabled and detects an anomaly within range. It starts to beep faster the closer you get. It will always prioritize the closest anomaly for the beeping!
 
 Depending on the mission settings, it stops beeping if there is _no active_ anomaly in range.
 
