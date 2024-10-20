@@ -1,3 +1,27 @@
+# Burner
+
+A static field of ever hot air. When ventured into the field scorching flame suddenly manifest burning and setting anyone who enters aflame.
+
+## Setup
+
+The 3den module will spawn a burner anomaly at the placed location.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createBurner
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+
+Returns:
+    Anomaly Trigger
+```
+
 # Comet
 
 The comet anomaly is a wandering anomaly, it does stay put in one place like many other. It burns, set aflame, and kills anyone which it touches. True to its game counter part it goes in a fixed path loop.
@@ -28,7 +52,7 @@ This path gets smoothened using bezier curves. If you see the comet clip through
 
 ## Scripting
 
-This function can only be run on server.
+Must be executed on server!
 
 ```
 Function: diwako_anomalies_main_fnc_createComet
@@ -42,6 +66,104 @@ Returns:
     Anomaly Trigger
 ```
 
+# Electra
+
+A field of static electricity buzzing around, shocking anyone who dares to enter.
+
+## Setup
+
+The 3den module will spawn an electra anomaly at the placed location.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createElectra
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+
+Returns:
+    Anomaly Trigger
+```
+
+# Fog
+
+A large field filled with white fog. It seems harmless until you breath in the fog, then it corodes your lungs.
+
+## Setup
+
+Place the module in 3den, you see that it has an area around it. Modify the area to your liking, **make sure to have Size attribute A and B the same**, as the module will only use the A attribute!
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createFog
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+    _radius - Radius parameter of area anomaly (default: 10)
+    _isRectangle - is this anomaly rectangular shaped (default: true)
+
+    Currently under construction and does not work on effect right now
+    _angle - Angle the anomaly should have (default: 0)
+```
+
+# Fruitpuch
+
+Weird green goo on a surface that seems to bubble and emit green light. Who ever steps into that gets a nasty chemical burn on their feet. One is seemingly harmless, but they come in number and are always blocking your path...
+
+## Setup
+
+The 3den module will spawn a fruitpunch anomaly at the placed location.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createFruitPunch
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+
+Returns:
+    Anomaly Trigger
+```
+
+# Meatgrinder
+
+An anomaly that looks at first like some whirling leafs, same as a springboard, but once it is acivated it sucks anything in and then minces it into fine dust, or if it was something living, into minced meat.
+
+## Setup
+
+The 3den module will spawn a meatgrinder anomaly at the placed location.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createMeatgrinder
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+
+Returns:
+    Anomaly Trigger
+```
+
 # Psy Discharge
 
 A ball shaped anomaly suddenly appearing in the sky. The shape grows until it bursts and unleashes "psy energy" which damages anyone standing beneath the sphere.
@@ -50,7 +172,7 @@ A ball shaped anomaly suddenly appearing in the sky. The shape grows until it bu
 
 The module in 3den will fire upon mission preview or start, you can prevent this by using trigger logic. I am sure there are tons of tutorials around to delay module activation until then.
 
-This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled.
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
 
 ## Scripting
 
@@ -63,5 +185,60 @@ Parameter:
     _pos - PositionASLwhere the anomaly should be (default: [0,0,0]])
 
 Returns:
-    nothing
+    Anomaly Trigger
+```
+
+# Springboard
+
+Seen as whirling leafs, upon closer inspection you see small refraction of small things being repulsed from entereing. If anyone touches the anomaly, they are forcibly flung away from it.
+
+## Setup
+
+The 3den module will spawn a springboard anomaly at the placed location.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createSpringboard
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+
+Returns:
+    Anomaly Trigger
+```
+
+# Teleport
+
+A large disc of pulsing energy, it hums when close. Touching it will forcibly relocate you to its sister anomaly enabling faster travel or access to hidden spot. Or just death, who knows.
+
+## Setup
+
+## Setup
+
+The 3den module will spawn a teleport anomaly at the placed location.
+
+You **MUST** set a teleport ID in the module. Any other teleport anomaly with the same ID will act as its sister anomaly.
+
+You **cannot** have more than two teleport anomaly with the same ID, you need to chose another ID and pair it with another anomaly.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createTeleport
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+    _id - ID which connects teleporters
+
+Returns:
+    Anomaly Trigger
 ```
