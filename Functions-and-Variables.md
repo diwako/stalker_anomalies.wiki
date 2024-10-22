@@ -2,6 +2,30 @@ While the anomaly functions are inside the anomaly page, there are a few more fu
 
 # Functions
 
+## createAnomalyField
+
+Helper function to create a bunch of anomalies in the specified area. The placement of the anomalies will be random, but within the given area of the module.
+
+With this module you can create 4 types of anomalies, springboards, burners, electras and meatgrinders. If you need others supported, let me know!
+
+This function is also available as module in 3den!
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createAnomalyField
+
+Parameter:
+    _posParams - array containing parameters for the function CBA_fnc_randPosArea, See dokumentation here:http://cbateam.github.io/CBA_A3/docs/files/common/fnc_randPosArea-sqf.html (default: [])
+    _springboard    - how many anomalies of the type springboard should be created (default: 0)
+    _burner         - how many anomalies of the type burner should be created (default: 0)
+    _electra        - how many anomalies of the type electra should be created (default: 0)
+    _meatgrinder    - how many anomalies of the type meatgrinder should be created (default: 0)
+
+Returns:
+    array of all crated anomalies
+```
+
 ## deleteAnomalies
 
 Deletes anomalies and removes the effects for players. Valid anomalies can be found in the holder array named `diwako_anomalies_main_holder` or by checking if a trigger has set the variable named `diwako_anomalies_main_anomalyType`.
