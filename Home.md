@@ -6,7 +6,7 @@ Features and modules are described in appropriate pages.
 # Requirements
 The latest version of [CBA](https://github.com/CBATeam/CBA_A3).
 
-[ACE3](https://github.com/acemod/ACE3) is fully supported, but not needed.
+[ACE3](https://github.com/acemod/ACE3) is fully supported, but not needed.\
 [ZEN](https://steamcommunity.com/workshop/filedetails/?id=1779063631) is highly recommended if you are zeusing, but not needed if you just use the 3den editor. When using ZEN you can spawn the anomalies from the zeus UI.
 
 # Releases
