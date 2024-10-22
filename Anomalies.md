@@ -1,6 +1,6 @@
 # Burner
 
-A static field of ever hot air. When ventured into the field scorching flame suddenly manifest burning and setting anyone who enters aflame.
+A static field of ever hot air. When ventured into the field scorching flames suddenly manifest burning and setting anyone who enters aflame.
 
 ## Setup
 
