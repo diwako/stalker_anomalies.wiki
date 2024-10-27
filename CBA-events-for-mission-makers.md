@@ -171,3 +171,18 @@ This stage lasts for **30 seconds**.
 The last stage of a blowout. The damaging psy wave is about to roll in. This wave will hit in **10 seconds**. But before that, unsheltered players will be flung to the ground roughly 7 seconds into the stage.
 
 Once the final wave hits any unsheltered players, they are dead instantly.
+
+## startBlowout
+
+This is an event consumed by the server to start a blowout. Of course, a mission maker can add an event handler to that as well or raise the event themselves on server to trigger a blowout.
+
+The time parameter is the time when the deadly wave should hit the players. Here it needs to be considered that there are multiple stages, that is stage 1, 3 and 4, to a blowout which combined are 100 seconds. As the hold stage (stage 2) should have some time of at least 2 seconds, the minimum number here is 102. Anything lower will not trigger a blowout!
+
+Locality: Server only
+
+Full event name: diwako_anomalies_main_startBlowout
+
+Parameters:
+
+1. \_time - number, how long until the deadly wave hits the players, minimum 102!
+1. \_direction - number, from which bearing should the deadly wave approach?
