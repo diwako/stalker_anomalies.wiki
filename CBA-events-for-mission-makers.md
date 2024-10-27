@@ -186,3 +186,9 @@ Parameters:
 
 1. \_time - number, how long until the deadly wave hits the players, minimum 102!
 1. \_direction - number, from which bearing should the deadly wave approach?
+
+Example:
+
+```sqf
+["diwako_anomalies_main_startBlowout", [400, random 360]] call CBA_fnc_serverEvent;
+```
