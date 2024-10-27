@@ -100,13 +100,26 @@ Returns:
 Object namespace variable! \
 `anomaly_ignore`
 
-When zeusing, teleporting into your own placed anomalies might a bit suboptimal. There is a variable you can set that most anomalies will leave you alone.
+When zeusing, teleporting into your own placed anomalies might be a bit suboptimal. There is a variable you can set that most anomalies will leave you alone.
 
-Simply set it to true and you are bueno. Just make sure that variable is synced as well.
+Simply set it to true and you are bueno. Just make sure that variable is synced as well. This variable will also ignore the bad effects of the blowout event.
 
 Examples: \
 initPlayerLocal.sqf - `player setVariable ["anomaly_ignore", true, true];` \
 3den init box - `this setVariable ["anomaly_ignore", true];`
+
+## blowout_safe
+
+Object namespace variable! \
+`blowout_safe`
+
+Extra object namespace variable for just the blowout event. It prevents being knocked over and killed by the blowout. Can be used to create your own little safe spaces in which players can take shelter in, in case the automatic check does not declare the hiding spot to be safe.
+
+Does not need syncing to everyone else.
+
+Examples: \
+initPlayerLocal.sqf - `player setVariable ["blowout_safe", true];` \
+3den init box - `this setVariable ["blowout_safe", true];`
 
 ## detectorActive
 
