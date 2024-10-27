@@ -103,7 +103,7 @@ Full event name: diwako_anomalies_main_teleportOnEnter
 
 Parameters:
 
-1. \_obj - object that got damaged/killed
+1. \_obj - object that is about to be teleported
 1. \_trg - the entrance teleport trigger
 1. \_exit - the exit teleport trigger
 
