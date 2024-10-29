@@ -4,7 +4,7 @@ While the anomaly functions are inside the anomaly page, there are a few more fu
 
 ## blowoutWave
 
-Shows an approaching wave of psy energy used in the blowout event. The wave is none damaging, merely an effect.
+Shows an approaching wave of psy energy used in the blowout event. The wave is none damaging, merely an effect. Wave is only shown on machines this function is run on.
 
 ```
 Function: diwako_anomalies_main_fnc_blowoutWave
