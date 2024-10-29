@@ -219,7 +219,7 @@ Returns:
 
 # Teleport
 
-A large disc of pulsing energy, it hums when close. Touching it will forcibly relocate you to its sister anomaly enabling faster travel or access to hidden spots. Or just death, who knows.
+A large disc of pulsing energy, it hums when close. Touching it will forcibly relocate you to one of its sister anomalies enabling faster travel or access to hidden spots. Or just death, who knows.
 
 ## Setup
 
@@ -227,7 +227,7 @@ The 3den module will spawn a teleport anomaly at the placed location.
 
 You **MUST** set a teleport ID in the module. Any other teleport anomaly with the same ID will act as its sister anomaly.
 
-You **cannot** have more than two teleport anomalies with the same ID, you need to choose another ID and pair it with another anomaly.
+You **can** have more than two teleport anomalies with the same ID!
 
 _This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
 
