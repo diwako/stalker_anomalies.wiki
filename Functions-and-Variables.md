@@ -2,6 +2,20 @@ While the anomaly functions are inside the anomaly page, there are a few more fu
 
 # Functions
 
+## blowoutWave
+
+Shows an approaching wave of psy energy used in the blowout event. The wave is none damaging, merely an effect.
+
+```
+Function: diwako_anomalies_main_fnc_blowoutWave
+
+Parameter:
+    _time - seconds when it makes contact with the player (default: 10)
+
+Returns:
+    nothing
+```
+
 ## createAnomalyField
 
 Helper function to create a bunch of anomalies in the specified area. The placement of the anomalies will be random, but within the given area of the module.
@@ -24,6 +38,21 @@ Parameter:
 
 Returns:
     array of all crated anomalies
+```
+
+## createLocalLightningBolt
+
+Shows a none destructive local only lightning bolt at given position. Uses the map's configured thunder sounds. \
+Only appears on the machine this function is run on.
+
+```
+Function: diwako_anomalies_main_fnc_createLocalLightningBolt
+
+Parameters:
+    _pos - PositionAGL, can be left empty for effect to show randomly around the player (default: [])
+
+Returns:
+    nothing
 ```
 
 ## deleteAnomalies
@@ -77,6 +106,20 @@ Returns:
     true or false, if item is in inventory or empty string is given
 ```
 
+## isInShelter
+
+Checks if the given unit is considered in shelter from a blowout.
+
+```
+Function: diwako_anomalies_main_fnc_isInShelter
+
+Parameter:
+    _unit - unit to check if in shelter (default: objNull)
+
+Returns:
+    boolean, true if safe
+```
+
 ## minceCorpse
 
 Want to see big fleshy bits fly around? This is the function for you! Turns any object, be it organic or otherwise, into red paste and hides the body.
@@ -88,6 +131,36 @@ Function: diwako_anomalies_main_fnc_minceCorpse
 
 Parameter:
     _body - Object that is about to be minced (default: objNull)
+
+Returns:
+    nothing
+```
+
+## psyEffect
+
+Hear psy voices, shake the screen slightly and tint the screen increasingly orange.
+
+Has 4 different strength settings ranging from 0 to 3. 0 being no effect and 3 being highest effect.
+
+```
+Function: diwako_anomalies_main_fnc_psyEffect
+
+Parameters:
+    _strength - Integer Number as strength of the effects, 0 for off and max of 3 for maximum effect (default: 0)
+
+Returns:
+    nothing
+```
+
+## showPsyWavesInSky
+
+Shows orange psy lines in the sky. Takes two minutes to fully show, five minutes to fully disappear.
+
+```
+Function: diwako_anomalies_main_fnc_showPsyWavesInSky
+
+Parameter:
+    _show - boolean, show sky waves (default: false)
 
 Returns:
     nothing
