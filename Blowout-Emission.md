@@ -75,7 +75,7 @@ Why is this the case, why does Arma do this? Simple, it is super-fast and effici
 
 This is the reason I am using this command as well, additionally with some ray casts to check if you have a roof above you and are not just standing in the doorway to the outside.
 
-The main issue here is, not ever building is considered safe then. Doing it the old way with using just ray casts is expensive, thus slow, and can have a ton of false positives. As in, standing beneath a tree might be considered safe, because you are "not in the open". Or random props around you might make you unsafe because the props are not configured as buildings. Or standing in a large warehouse is not safe because the walls around you are too far away and the ray casts are not hitting them, making them think you are in an open field. Or some buildings have windows on the roof, standing beneath a broken window will simply mean your head is in the open, thus unsafe, and so on, you get the gist.
+The main issue here is, not every building is considered safe then. Doing it the old way with using just ray casts is expensive, thus slow, and can have a ton of false positives. As in, standing beneath a tree might be considered safe, because you are "not in the open". Or random props around you might make you unsafe because the props are not configured as buildings. Or standing in a large warehouse is not safe because the walls around you are too far away and the ray casts are not hitting them, making them think you are in an open field. Or some buildings have windows on the roof, standing beneath a broken window will simply mean your head is in the open, thus unsafe, and so on, you get the gist.
 
 ### The mission maker way
 
