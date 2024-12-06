@@ -52,7 +52,7 @@ The function is named `diwako_anomalies_main_fnc_blowoutCoordinator`. Its parame
 |3|\_useSirens|Boolean value if there should be sirens be heard|true|
 |4|\_onlyPlayers|Should only players be affected by this? Performance warning for setting this to false with many AI on the map|true|
 
-There is a also a CBA even named `diwako_anomalies_main_startBlowout` registered on the server, that just pushes through the given parameter directly into the function. That means you can just do a CBA server event and do not have to deal with locality.
+There is a also a CBA event named `diwako_anomalies_main_startBlowout` registered on the server, that just pushes through the given parameter directly into the function. That means you can just do a CBA server event and do not have to deal with locality.
 
 Example
 
