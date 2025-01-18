@@ -24,7 +24,7 @@ Returns:
 
 # Comet
 
-The comet anomaly is a wandering anomaly, it does stay put in one place like many other. It burns, sets aflame, and kills anyone which it touches. True to its game counterpart it goes in a fixed path loop.
+The comet anomaly is a wandering anomaly, it does not stay put in one place like many other. It burns, sets aflame, and kills anyone which it touches. True to its game counterpart it goes in a fixed path loop.
 
 ## Setup
 
