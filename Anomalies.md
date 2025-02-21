@@ -22,6 +22,37 @@ Returns:
     Anomaly Trigger
 ```
 
+# Clicker
+
+Ever walked around a village, seeing no anomaly or your detector not going off, but then a bright light appears in front of you, explodes in your face, blinds you, and also sets you on fire (If ACE fire is loaded)? That was a clicker anomaly. An anomaly which lies in wait for unsuspecting victims, occupies a larger area, and is in general a pain to deal with.
+
+Considered one of the worst anomalies out there, as you need to know it is there else it surprises, and possibly kills, you.
+
+## Setup
+
+The 3den module will spawn a clicker anomaly area at the placed location. The area the module indicates will be the full activation area of the anomaly; thus it is advised to place it very carefully.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createClicker
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0])
+    _radiusA - Radius A parameter of area anomaly (default: 10)
+    _radiusB - Radius B parameter of area anomaly (default: 10)
+    _isRectangle - is this anomaly rectangular shaped (default: true)
+    _angle - Angle the anomaly should have (default: 0)
+    _height - Height of the area (default: 8)
+
+Returns:
+    Anomaly Trigger
+```
+
 # Comet
 
 The comet anomaly is a wandering anomaly, it does not stay put in one place like many other. It burns, sets aflame, and kills anyone which it touches. True to its game counterpart it goes in a fixed path loop.
@@ -212,7 +243,7 @@ Must be executed on server!
 Function: diwako_anomalies_main_fnc_createSpringboard
 
 Parameter:
-    _pos - PositionASL where the anomaly should be (default: [0,0,0]])
+    _pos - PositionASL where the anomaly should be (default: [0,0,0])
 
 Returns:
     Anomaly Trigger
