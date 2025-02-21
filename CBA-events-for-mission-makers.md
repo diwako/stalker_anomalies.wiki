@@ -15,6 +15,19 @@ Parameters:
 1. \_obj - object that got damaged/killed
 1. \_trg - the anomaly trigger
 
+## clickerOnDamage
+
+Activates whenever something or someone gets flashbanged by a clicker anomaly.
+
+Locality: Server only
+
+Full event name: diwako_anomalies_main_clickerOnDamage
+
+Parameters:
+
+1. \_obj - object that got damaged/killed
+1. \_trg - the anomaly trigger
+
 ## cometOnDamage
 
 Whenever a comet anomaly burns something, this event is thrown
