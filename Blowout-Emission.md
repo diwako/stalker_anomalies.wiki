@@ -51,13 +51,15 @@ The function is named `diwako_anomalies_main_fnc_blowoutCoordinator`. Its parame
 |2|\_direction|Direction the wave approaches, in bearing degrees|0|
 |3|\_useSirens|Boolean value if there should be sirens be heard|true|
 |4|\_onlyPlayers|Should only players be affected by this? Performance warning for setting this to false with many AI on the map|true|
+|5|\_isLethal|The final blowout wave is lethal and kills those that are not in cover|true|
+|6|\_environmentParticleEffects|When enabled causes leaves blowing in the wind, dust being kicked up and some other things|true|
 
 There is a also a CBA event named `diwako_anomalies_main_startBlowout` registered on the server, that just pushes through the given parameter directly into the function. That means you can just do a CBA server event and do not have to deal with locality.
 
 Example
 
 ```sqf
-["diwako_anomalies_main_startBlowout", [_time, _direction, _useSirens, _onlyPlayers]] call CBA_fnc_serverEvent;
+["diwako_anomalies_main_startBlowout", [_time, _direction, _useSirens, _onlyPlayers, _isLethal, _environmentParticleEffects]] call CBA_fnc_serverEvent;
 ```
 
 ## How is a player safe from a blowout?
