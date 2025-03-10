@@ -183,7 +183,7 @@ This stage lasts for **30 seconds**.
 
 The last stage of a blowout. The damaging psy wave is about to roll in. This wave will hit in **10 seconds**. But before that, unsheltered players will be flung to the ground roughly 7 seconds into the stage.
 
-Once the final wave hits any unsheltered players, they are dead instantly.
+Once the final wave hits any unsheltered players, they are dead instantly if the blowout is set to be lethal.
 
 ## startBlowout
 
