@@ -175,7 +175,7 @@ Object namespace variable! \
 
 When zeusing, teleporting into your own placed anomalies might be a bit suboptimal. There is a variable you can set that most anomalies will leave you alone.
 
-Simply set it to true and you are bueno. Just make sure that variable is synced as well. This variable will also ignore the bad effects of the blowout event.
+Simply set it to true and you are bueno. Just make sure that variable is synced as well. This variable will also ignore the bad effects of the blowout event and will exclude the player from checks in the procedural anomaly spawning system.
 
 Examples: \
 initPlayerLocal.sqf - `player setVariable ["anomaly_ignore", true, true];` \
