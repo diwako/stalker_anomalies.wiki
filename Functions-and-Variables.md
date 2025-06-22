@@ -166,6 +166,22 @@ Returns:
     nothing
 ```
 
+## bloodEffect
+
+Shows a bloody screens, so real, for a given amount of seconds. Can be called multiple times, time to show will be updated to the highest value. \
+This function has only local effect!
+
+```
+Function: diwako_anomalies_main_fnc_bloodEffect
+
+Parameters:
+    _time - Bleeding time in seconds, could be <5;90>
+            Can be called multiple times, time for blood on screen will update
+
+Returns:
+    nothing
+```
+
 # Variables
 
 ## anomaly_ignore
