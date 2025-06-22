@@ -22,8 +22,10 @@ The function will be given two parameters:
 
 - burner
 - comet
+- clicker
 - electra
 - fog
 - fruitpunch
+- razor
 - springboard
 - psydischarge
