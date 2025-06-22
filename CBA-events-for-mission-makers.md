@@ -93,6 +93,19 @@ Parameters:
 1. \_obj - object that got damaged/killed
 1. \_trg - the anomaly trigger
 
+## razorOnDamage
+
+Activates whenever something or someone gets cut by a razor anomaly.
+
+Locality: Where object is local only
+
+Full event name: diwako_anomalies_main_razorOnDamage
+
+Parameters:
+
+1. \_obj - object that got cut
+1. \_trg - the anomaly trigger
+
 ## springboardOnDamage
 
 Activates whenever something or someone gets flung or killed by a springboard anomaly.
