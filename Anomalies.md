@@ -225,6 +225,32 @@ Returns:
     Anomaly Trigger
 ```
 
+# Razor
+
+An anomaly consisting out of multiple glass shards which are hovering around. The shards are razor sharp, hence its name, and touching them with too much velocity causes bleeding.
+
+It is said if you make yourself small and move slowly it does nothing allowing unharmd passage through the anomaly.
+
+## Setup
+
+The 3den module will spawn a razor anomaly at the placed location.
+
+_This anomaly is included for Zeus, if you have the Zeus Enhanced mod enabled._
+
+## Scripting
+
+Must be executed on server!
+
+```
+Function: diwako_anomalies_main_fnc_createRazor
+
+Parameter:
+    _pos - PositionASL where the anomaly should be (default: [0,0,0])
+
+Returns:
+    Anomaly Trigger
+```
+
 # Springboard
 
 Seen as whirling leaves, upon closer inspection you see small refraction of small things being repulsed from entering. If anyone touches the anomaly, they are forcibly flung away from it.
