@@ -1,3 +1,10 @@
+# WIKI HAS MOVED!
+## This wiki is not updated anymore!
+**Visit this site instead: https://diwako.github.io/stalker_anomalies/**
+
+
+
+
 # Diwako's STALKER-like anomalies rework
 This is the knowledge hub of the *Diwako's STALKER-like anomalies rework* mod for ARMA 3. The mod is fully open source and happily accepts contributions.
 
